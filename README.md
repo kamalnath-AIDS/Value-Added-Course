@@ -1,1 +1,1 @@
-# Value-Added-Course
+VALUE ADDED COURSE
